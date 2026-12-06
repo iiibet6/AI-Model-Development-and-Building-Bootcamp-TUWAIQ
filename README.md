@@ -14,10 +14,6 @@ This repository documents my learning journey, hands-on projects, and practical 
 - Large Language Models (LLMs)
 - Machine Learning Final Project
 
-## Projects
-
-Each project is organized into a separate folder containing its implementation, documentation, and evaluation results.
-
 ## Tools & Technologies
 
 - Python
@@ -29,5 +25,4 @@ Each project is organized into a separate folder containing its implementation, 
 - Scikit-learn
 
 ## Repository Status
-
 This repository is continuously updated throughout the bootcamp.
