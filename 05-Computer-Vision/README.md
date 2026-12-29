@@ -1,15 +1,26 @@
-# 05 — Computer Vision
+# Saudi Currency Detection using YOLO26
 
-This section covers practical applications of Computer Vision, focusing on image processing, visual feature extraction, and object detection.
+## Project Overview
+An object detection project focused on detecting and recognizing Saudi currency denominations using YOLO26.
 
-### Topics & Projects
-- Image Processing using OpenCV
-- Convolutional Neural Networks (CNNs)
-- Object Detection
-- YOLO26 — Saudi Currency Detection
-  - Transfer Learning
-  - Partial Fine-Tuning
-  - Full Fine-Tuning
-  - Model Evaluation and Performance Analysis
+## Dataset
+Saudi Currencies Dataset — Roboflow.
 
-**Frameworks & Tools:** Python, OpenCV, PyTorch, Ultralytics YOLO, and Roboflow.
+## Experimental Approaches
+1. Transfer Learning (Feature Extraction)
+2. Partial Fine-Tuning
+3. Full Fine-Tuning
+
+## Model Evaluation
+The experiments are compared using:
+- Precision
+- Recall
+- F1-Score
+- mAP@50
+- mAP@50-95
+
+## Best Model
+Partial Fine-Tuning achieved the highest validation mAP@50-95 of 0.94496.
+
+## Tools & Technologies
+Python, PyTorch, Ultralytics YOLO26, Roboflow, and RunPod.
