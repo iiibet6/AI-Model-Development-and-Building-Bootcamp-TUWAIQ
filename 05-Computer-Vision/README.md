@@ -2,6 +2,7 @@
 
 # Saudi Currency Detection using YOLO26
 <img width="2384" height="1581" alt="best_model_test_predictions" src="https://github.com/user-attachments/assets/b135e1aa-a4c7-4dfd-bf08-24adf21f426e" />
+
 ## Project Team
 
 - [Albatul Al-Rashdan](https://github.com/iiibet6)
