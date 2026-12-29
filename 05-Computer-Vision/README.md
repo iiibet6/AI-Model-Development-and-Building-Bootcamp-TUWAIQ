@@ -1,4 +1,7 @@
+
+
 # Saudi Currency Detection using YOLO26
+![Uploading best_model_test_predictions.png…]()
 
 ## Project Overview
 An object detection project focused on detecting and recognizing Saudi currency denominations using YOLO26.
