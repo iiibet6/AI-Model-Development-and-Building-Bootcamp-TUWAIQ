@@ -1,7 +1,7 @@
 
 
 # Saudi Currency Detection using YOLO26
-![Uploading best_model_test_predictions.png…]()
+<img width="2384" height="1581" alt="best_model_test_predictions" src="https://github.com/user-attachments/assets/b135e1aa-a4c7-4dfd-bf08-24adf21f426e" />
 
 ## Project Overview
 An object detection project focused on detecting and recognizing Saudi currency denominations using YOLO26.
