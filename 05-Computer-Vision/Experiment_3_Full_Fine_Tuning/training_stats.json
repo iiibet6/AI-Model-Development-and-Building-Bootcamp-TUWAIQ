@@ -1,0 +1,11 @@
+{
+  "Total Parameters": 2537288,
+  "Trainable Parameters": 2537288,
+  "Frozen Parameters": 0,
+  "Trainable Percentage": 100.0,
+  "Training Time (seconds)": 850.9384027719498,
+  "Learning Rate": 1e-05,
+  "Epochs Requested": 50,
+  "Batch Size": 64,
+  "GPU": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+}
