@@ -1,0 +1,4 @@
+Experiment,Best Epoch,Validation Precision,Validation Recall,Validation mAP50,Validation mAP50-95
+Partial Fine-Tuning,46,0.98821,0.97762,0.98317,0.94496
+Full Fine-Tuning,50,0.97478,0.9588,0.97917,0.93839
+Feature Extraction,49,0.67233,0.60359,0.68546,0.55147

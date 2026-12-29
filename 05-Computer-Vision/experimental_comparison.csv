@@ -1,0 +1,4 @@
+Experiment,Learning Rate,Trainable Parameters,Validation Performance,Training Time
+Feature Extraction,0.001,274664,Precision: 0.6723; Recall: 0.6036; mAP50: 0.6855; mAP50-95: 0.5515,12.74 min
+Partial Fine-Tuning,0.0001,2227688,Precision: 0.9882; Recall: 0.9776; mAP50: 0.9832; mAP50-95: 0.9450,10.77 min
+Full Fine-Tuning,1e-05,2537288,Precision: 0.9748; Recall: 0.9588; mAP50: 0.9792; mAP50-95: 0.9384,14.18 min
